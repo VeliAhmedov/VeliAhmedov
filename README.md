@@ -1,9 +1,14 @@
 
 # Veli Ahmedov
 
-![Vue Coding Animation](https://media3.giphy.com/media/J67qxGAJvwFOjxAqPM/giphy.gif)
+<p align="center">
+  <img src="https://media3.giphy.com/media/J67qxGAJvwFOjxAqPM/giphy.gif" width="400" alt="Vue coding animation">
+</p>
 
-![Professional Titles](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+Developer;System+Architect;Software+Engineer;Innovative+Problem+Solver)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1800&color=58A6FF&center=true&vCenter=true&width=1000&lines=Backend+Developer+%7C+System+Architect+%7C+Software+Engineer+%7C+Innovative+Problem+Solver;Turning+complexity+into+clarity%2C+and+ideas+into+something+that+works.;Behind+every+reliable+system+is+a+thousand+thoughtful+decisions." alt="Professional introduction" />
+</p>
+
 
 ### Connect with me
 
