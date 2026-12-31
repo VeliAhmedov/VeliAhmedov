@@ -1,7 +1,7 @@
 
 # Veli Ahmedov
 
-<iframe src="https://giphy.com/embed/J67qxGAJvwFOjxAqPM" width="480" height="343" style="" frameBorder="0" class="giphy-embed" allowFullScreen></iframe><p><a href="https://giphy.com/gifs/ace-vue-vuejs-J67qxGAJvwFOjxAqPM">via GIPHY</a></p>
+![Vue Coding Animation](https://media3.giphy.com/media/J67qxGAJvwFOjxAqPM/giphy.gif)
 
 ![Professional Titles](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+Developer;System+Architect;Software+Engineer;Innovative+Problem+Solver)
 
