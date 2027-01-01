@@ -1,5 +1,5 @@
 
-# Veli Ahmedov
+![Veli Ahmedov, backend developer and system architect](https://raw.githubusercontent.com/VeliAhmedov/VeliAhmedov/main/profile-banner.svg)
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1800&color=58A6FF&center=true&vCenter=true&width=1200&lines=Backend+Developer+%7C+System+Architect+%7C+Software+Engineer+%7C+Innovative+Problem+Solver;Turning+complexity+into+clarity%2C+and+ideas+into+something+that+works.;Behind+every+reliable+system+is+a+thousand+thoughtful+decisions." alt="Professional introduction" />
