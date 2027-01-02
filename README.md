@@ -6,7 +6,7 @@
 </p>
 
 
-### Connect with me
+### Reach Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vali-ahmedov-0b2b5041b/)
 
